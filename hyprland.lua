@@ -10,6 +10,7 @@
 -- require("myColors")
 
 require("keybindings")
+require("autostartApps")
 
 ------------------
 ---- MONITORS ----
